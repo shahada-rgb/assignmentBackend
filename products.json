@@ -1,0 +1,62 @@
+[
+  {
+    "productId": 1,
+    "productName": "Veg Burger",
+    "description": "Good for vegetarians",
+    "stock": 50
+  },
+  {
+    "productId": 2,
+    "productName": "Chicken Burger",
+    "description": "Spicy chicken burger",
+    "stock": 40
+  },
+  {
+    "productId": 3,
+    "productName": "French Fries",
+    "description": "Crispy potato fries",
+    "stock": 100
+  },
+  {
+    "productId": 4,
+    "productName": "Coke",
+    "description": "Cold drink",
+    "stock": 80
+  },
+  {
+    "productId": 5,
+    "productName": "Pizza",
+    "description": "Cheese burst pizza",
+    "stock": 30
+  },
+  {
+    "productId": 6,
+    "productName": "Sandwich",
+    "description": "Grilled sandwich",
+    "stock": 35
+  },
+  {
+    "productId": 7,
+    "productName": "Ice Cream",
+    "description": "Vanilla flavor",
+    "stock": 60
+  },
+  {
+    "productId": 8,
+    "productName": "Pasta",
+    "description": "Creamy white sauce pasta",
+    "stock": 25
+  },
+  {
+    "productId": 9,
+    "productName": "Noodles",
+    "description": "Spicy noodles",
+    "stock": 45
+  },
+  {
+    "productId": 10,
+    "productName": "Coffee",
+    "description": "Hot coffee",
+    "stock": 70
+  }
+]
